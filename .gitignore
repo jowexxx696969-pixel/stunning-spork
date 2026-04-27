@@ -32,3 +32,6 @@ google-services.json
 
 # Android Profiling
 *.hprof
+<uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED" />
+<uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+
